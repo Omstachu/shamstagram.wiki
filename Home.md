@@ -8,6 +8,7 @@
 * See posts on home page
 * Upload images for new posts
 * Delete Images from user uploaded posts
+>> * Redirects to Profile Page on new post
 
 `Description`
 * Add Description to user uploaded post
@@ -31,8 +32,25 @@
 
 * See only a Login/Signup page
 
+## Following/Followers
 
+# Users Can:
 
- 
+`Own Profile`
+* Add a profile image to their page 
+* Add/Edit/Delete Bio from their own page
+* See Follower/Following Count
+* Edit/Delete Posts
 
+`Other User's Profile`
+* See profile image for that user
+* See all posts from that user
+* See Follower/Following Count
 
+`Following`
+* Follow other users to prioritize them on their following feed
+* Unfollow other users that have previously been followed
+
+`Feed`
+* Feed display 20~ most recent posts by followed user
+* After 20~ posts displays posts by users who are not followed
