@@ -10,7 +10,7 @@
     * I would like the website to log me in upon successful completion of the sign-up form.
         * So that I can seamlessly access the site's functionality
     * When I enter invalid data on the sign-up form:
-        * I would like the website to inform me of the validations I failed to pass, and 
+        * I would like the website to inform me of the validations I failed to pass, and
         * repopulate the form with my valid entries (except my password).
        So that I can try again without needing to refill forms I entered valid data into.
 
@@ -75,4 +75,12 @@
     * I can click "Delete" to permanently delete a Post I have made.
       * So that when I realize I shouldn't have publicly shared something, I can easily remove it.
 
-##
+## Following/Followers
+
+* As a logged in user, I want to be able to follow other users
+    *  So that I can see their posts first when looking at my feed
+    * I want to be able to follow a user when viewing their profile page
+        *  When I click the "Follow" it should change to "Following"
+            * So I know when I have already followed a user.
+* I would like to see my follower/following count when viewing a profile page.
+    * So I can compare myself to my peers
