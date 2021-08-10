@@ -8,7 +8,7 @@
 * See posts on home page
 * Upload images for new posts
 * Delete Images from user uploaded posts
->> * Redirects to Profile Page on new post
+* Redirects to Profile Page on new post
 
 `Description`
 * Add Description to user uploaded post
