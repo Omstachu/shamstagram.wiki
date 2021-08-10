@@ -46,6 +46,7 @@
 
 `Other User's Profile`
 * See profile image for that user
+* See User's bio
 * See all posts from that user
 * See Follower/Following Count
 
