@@ -53,6 +53,8 @@
 `Following`
 * Follow other users to prioritize them on their following feed
 * Unfollow other users that have previously been followed
+* Follow button appears on both profile page and posts.
+>> * Turns into a following or unfollow button if user is already followed
 
 `Feed`
 * Feed display 20~ most recent posts by followed user
