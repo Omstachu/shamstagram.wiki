@@ -1,38 +1,25 @@
 ## Images
 
-### Logged in User can:
+`Account Creation/Login`
+* Users can't access any features unless logged in
+* Users can use a demo login to try the site
+* Logged in users are directed to a page displaying posts
+* Logged out users are directed to the login page
 
-`Images`
+`Posts`
 * See posts on home page
 * Upload images for new posts
 * Delete Images from user uploaded posts
 * Redirects to Profile Page on new post
-
-`Description`
-* Add Description to user uploaded post
-* Delete Description from user uploaded posts
-* Edit Description on user uploaded posts
+* Add/Delete/Edit Description to user uploaded post
 
 `Likes`
-* Add a like to a post made by any user
-* Remove their own like from a previously liked post
-* Bonus
->> * Add/Remove a like from a comment
+* Add/Remove a like on any post
 
 `Comments`
-* Add a comment to any post
-* Delete a comment made by that user
-* Edit a comment made by that user
-* Bonus
->> * Add a comment to a comment
-
-### Logged out Users can:
-
-* See only a Login/Signup page
+* Add/Delete/Edit a comment on any post
 
 ## Following/Followers
-
-# Users Can:
 
 `Own Profile`
 * Add a profile image to their page 
@@ -52,9 +39,8 @@
 * Follow other users to prioritize them on their following feed
 * Unfollow other users that have previously been followed
 * Follow button appears on both profile page and posts.
->> * Turns into a following or unfollow button if user is already followed
 
-`Feed`
-* Feed display 20~ most recent posts by followed users
-* After 20~ posts displays posts by users who are not followed
-* User's can only see their own posts until a critical mass of followers is achieved
+# Bonus Features
+
+* Add a comment to a comment
+* Add/Remove a like from a comment
