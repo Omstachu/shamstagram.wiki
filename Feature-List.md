@@ -1,5 +1,3 @@
-# Feature List
-
 ## Images
 
 ### Logged in User can:
