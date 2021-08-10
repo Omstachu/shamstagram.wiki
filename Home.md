@@ -48,7 +48,7 @@
 * See profile image for that user
 * See User's bio
 * See all posts from that user
-* See Follower/Following Count
+* See Follower/Following/Post Count
 
 `Following`
 * Follow other users to prioritize them on their following feed
