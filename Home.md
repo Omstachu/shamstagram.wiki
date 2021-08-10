@@ -41,6 +41,7 @@
 * Edit/Delete profile image on their page
 * Add/Edit/Delete Bio from their own page
 * See Follower/Following Count
+* See Post Count
 * Edit/Delete Posts
 
 `Other User's Profile`
