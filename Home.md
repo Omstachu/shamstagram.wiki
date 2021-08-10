@@ -57,6 +57,6 @@
 >> * Turns into a following or unfollow button if user is already followed
 
 `Feed`
-* Feed display 20~ most recent posts by followed user
+* Feed display 20~ most recent posts by followed users
 * After 20~ posts displays posts by users who are not followed
 * User's can only see their own posts until a critical mass of followers is achieved
