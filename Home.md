@@ -38,6 +38,7 @@
 
 `Own Profile`
 * Add a profile image to their page 
+* Edit/Delete profile image on their page
 * Add/Edit/Delete Bio from their own page
 * See Follower/Following Count
 * Edit/Delete Posts
