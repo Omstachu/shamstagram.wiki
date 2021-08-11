@@ -44,7 +44,7 @@
 ### Create Posts
 
 * As a logged in user, I want to be able to create new posts.
-  * When I'm on any page, through the use of a button found on the navigation bar:
+  * While on any page, through the use of a button found on the navigation bar:
     * I can upload an image, add a description and submit a new post.
       * So that I can share my thoughts, pictures and memes with my friends.
 
