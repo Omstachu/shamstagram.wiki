@@ -6,4 +6,4 @@ Welcome to Shamstagram, a website where users can post fake images about their f
 
 
 
-This project was created by group 7 of the App Academy April Cohort, 
+This project was created by group 7 of the App Academy April Cohort.
