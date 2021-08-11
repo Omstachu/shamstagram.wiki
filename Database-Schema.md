@@ -1,0 +1,1 @@
+![Database Schema](https://github.com/Omstachu/shamstagram/blob/main/resources/shamstagram-db.png)
