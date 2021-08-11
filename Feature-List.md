@@ -2,7 +2,7 @@
 
 `Account Creation/Login`
 * Users can't access any features unless logged in
-* Users can use a demo login to try the site
+* Users can use a demo login to access the site
 * Logged in users are directed to a page displaying posts
 * Logged out users are directed to the login page
 
