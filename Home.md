@@ -6,5 +6,9 @@ Welcome to Shamstagram, a website where users can post fake images about their f
 
 ### [Database Schema](https://github.com/Omstachu/shamstagram/wiki/Database-Schema)
 
+### [API Routes](https://github.com/Omstachu/shamstagram/wiki/API-Routes)
+
+### [Deployment Guide](https://github.com/Omstachu/shamstagram/wiki/Deployment-Guide)
+
 
 This project was created by Brandon Simpson, Serge Kassangana, Nate Bernier, and Peter Mace
